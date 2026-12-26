@@ -2,9 +2,9 @@
 
 # Lumo Social
 
-**Plan a content calendar, adapt copy by channel and review campaign results.**
+**Plan posts locally, compare an AI rewrite and record the link after you publish manually.**
 
-规划内容日历，按渠道改写文案，核对发布记录与活动表现。
+在本机安排多平台内容，对比 AI 改写，手动发布后保存链接。
 
 [Website](https://social.lumoai.work/en) · [中文官网](https://social.lumoai.work/zh) · [Releases](https://github.com/0xfnzero/Lumo-Social/releases) · [Telegram](https://t.me/open_fnzero) · [Discord](https://discord.gg/jgQagg72ws)
 
@@ -12,11 +12,9 @@
 
 ## What you can do
 
-- **Publishing calendar** — Review the week across channels and time zones. Filter drafts, posts in review and scheduled content.
-- **Channel copy** — Adapt one message to a brand voice and target language. Preview attachments and check channel requirements.
-- **Client workspaces** — Create up to five client workspaces with separate assets, posts, channels and editor access.
-- **Delivery by client** — Schedule authorized channels. Export monthly counts by client and channel, separating receipts, manual confirmations and unresolved posts.
-- **Inbox and results** — Review available comments and metrics, configure keyword reply rules and export review reports by client.
+- **Content schedule** — Filter by channel, text or review status. Times use your device’s time zone.
+- **Review an AI draft** — Connect a text model, preview the suggested copy and decide whether to use it.
+- **Manual publication** — Copy your draft to the platform and save the published URL. This desktop preview does not auto-post.
 
 ## Desktop downloads
 
@@ -26,11 +24,9 @@ Open the app and authorize it in the system browser at [Lumo Account](https://au
 
 ## 功能介绍
 
-- **内容日历** — 按周查看不同渠道和时区的计划，筛选草稿、审核中和已排期的帖子。
-- **AI 改写** — 结合品牌口吻和目标语言改写同一条内容，预览正文与附件，检查平台限制。
-- **客户空间** — 一个主团队可建立五个客户空间，分别管理素材、帖子、渠道和编辑权限。
-- **客户交付月报** — 给已授权渠道排期，按客户和渠道导出月报，分开核算平台回执、人工确认与待核任务。
-- **评论与复盘** — 按渠道权限查看评论和指标，设置关键词回复规则，按客户导出审稿报表。
+- **本地排期** — 按平台、文案或审核状态筛选，排期使用设备本地时区。
+- **AI 改写** — 接入文本模型后先查看改写建议，确认再替换原文。
+- **手动发布** — 复制文案，前往对应平台手动发布，再回填链接。桌面预览版不自动发布。
 
 ## 下载与登录
 
